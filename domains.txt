@@ -1,4 +1,243 @@
+# YouTube: 18 доменов
+
+# Домены (вместе с поддоменами)
+ggpht.com
+googlevideo.com
+jnn-pa.googleapis.com
+returnyoutubedislikeapi.com
+wide-youtube.l.google.com
+youtu.be
+youtube-nocookie.com
+youtube-ui.l.google.com
 youtube.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
+youtubekids.com
+yt-video-upload.l.google.com
+yt.be
+yt3.googleusercontent.com
+ytimg.com
+ytimg.l.google.com
+yting.com
+
+# X (Twitter): 23 домена, 10 IP-подсетей
+
+# Домены (вместе с поддоменами)
+ads-twitter.com
+cms-twdigitalassets.com
+periscope.tv
+pscp.tv
+t.co
+tellapart.com
+tweetdeck.com
+twimg.com
+twitpic.com
+twitter.biz
+twitter.com
+twitter.jp
+twittercommunity.com
+twitterflightschool.com
+twitterinc.com
+twitteroauth.com
+twitterstat.us
+twtrdns.net
+twttr.com
+twttr.net
+twvid.com
+vine.co
+x.com
+
+# IP-подсети
+64.63.0.0/18
+103.252.112.0/22
+104.244.42.0/24
+104.244.44.0/22
+188.64.224.0/21
+192.133.76.0/22
+199.16.156.0/22
+199.59.148.0/22
+199.96.56.0/23
+202.160.128.0/22
+
+# Instagram: 79 доменов
+
+# Домены (вместе с поддоменами)
+achat-followers-instagram.com
+acheter-followers-instagram.com
+acheterdesfollowersinstagram.com
+acheterfollowersinstagram.com
+bookstagram.com
+carstagram.com
+cdninstagram.com
+chickstagram.com
+edge-mqtt.facebook.com
+fbcdn.net
+ig.me
+igcdn.com
+igsonar.com
+igtv.com
+imstagram.com
+imtagram.com
+instaadder.com
+instachecker.com
+instafallow.com
+instafollower.com
+instagainer.com
+instagda.com
+instagify.com
+instagmania.com
+instagor.com
+instagram-brand.com
+instagram-engineering.com
+instagram-help.com
+instagram-press.com
+instagram-press.net
+instagram.com
+instagramci.com
+instagramcn.com
+instagramdi.com
+instagramhashtags.net
+instagramhilecim.com
+instagramhilesi.org
+instagramium.com
+instagramizlenme.com
+instagramkusu.com
+instagramlogin.com
+instagramm.com
+instagramn.com
+instagrampartners.com
+instagramphoto.com
+instagramq.com
+instagramsepeti.com
+instagramtakipcisatinal.net
+instagramtakiphilesi.com
+instagramtips.com
+instagramtr.com
+instagran.com
+instagranm.com
+instagrem.com
+instagrm.com
+instagtram.com
+instagy.com
+instamgram.com
+instangram.com
+instanttelegram.com
+instaplayer.net
+instastyle.tv
+instgram.com
+intagram.com
+intagrm.com
+intgram.com
+kingstagram.com
+lnstagram-help.com
+lookaside.fbsbx.com
+mqtt-mini.facebook.com
+oninstagram.com
+online-instagram.com
+onlineinstagram.com
+theinstagramhack.com
+web-instagram.net
+wwwinstagram.com
+z-p3-chat-e2ee-ig.facebook.com
+z-p4-chat-e2ee-ig.facebook.com
+z-p42-chat-e2ee-ig.facebook.com
+
+
+# ChatGPT
+*.chatgpt.com
+*.openai.com
+*.oaistatic.com
+*.oaiusercontent.com
+*.oaistatsig.com
+
+# Claude
+*.claude.ai
+*.anthropic.com
+*.claude.com
+*.claudeusercontent.com
+
+# Gemini
+gemini.google.com
+accounts.google.com
+lh3.googleusercontent.com
+www.gstatic.com
+
+# Google AI Studio
+aistudio.google.com
+ai.google.dev
+generativelanguage.googleapis.com
+alkalimakersuite-pa.clients6.google.com
+
+# Grok
+*.grok.com
+*.x.ai
+accounts.spacex.ai
+
+# Microsoft Copilot
+*.copilot.microsoft.com
+edgeservices.bing.com
+login.live.com
+login.microsoftonline.com
+logincdn.msauth.net
+
+# DeepL
+*.deepl.com
+
+# ElevenLabs
+*.elevenlabs.io
+
+# Windsurf
+*.windsurf.com
+*.codeium.com
+*.codeiumdata.com
+*.devin.ai
+apis.google.com
+identitytoolkit.googleapis.com
+securetoken.googleapis.com
+
+# Trae.ai
+*.trae.ai
+
+# Manus
+*.manus.im
+api.manus.ai
+*.manus.space
+
+# Notion
+*.notion.com
+*.notion.so
+*.notion.site
+*.notionusercontent.com
+*.notion-static.com
+# Meta (Threads, Quest, AI): 26 доменов
+
+# Домены (вместе с поддоменами)
+atmeta.com
+binoculus.com
+buyoculus.com
+llama.com
+meta.ai
+meta.com
+metaaiusercontent.com
+metaaivm.com
+muse.ai
+ocul.us
+oculus-china.com
+oculus.com
+oculus2014.com
+oculus3d.com
+oculusblog.com
+oculusbrand.com
+oculuscasino.net
+oculuscdn.com
+oculusconnect.com
+oculusdiving.com
+oculusforbusiness.com
+oculusrift.com
+oculusvr.com
+powersunitedvr.com
+threads.com
+threads.net
 
 # ChatGPT
 *.chatgpt.com
