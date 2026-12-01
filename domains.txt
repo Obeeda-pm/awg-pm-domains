@@ -1,10 +1,7 @@
-# YouTube: 18 доменов
-
-# Домены (вместе с поддоменами)
+# YouTube
 *.ggpht.com
 *.googlevideo.com
 *.jnn-pa.googleapis.com
-*.returnyoutubedislikeapi.com
 *.wide-youtube.l.google.com
 *.youtu.be
 *.youtube-nocookie.com
@@ -20,112 +17,17 @@
 *.ytimg.l.google.com
 *.yting.com
 
-# X (Twitter): 23 домена (IP-подсети в ip-subnets.txt)
-
-# Домены (вместе с поддоменами)
-*.ads-twitter.com
-*.cms-twdigitalassets.com
-*.periscope.tv
-*.pscp.tv
-*.t.co
-*.tellapart.com
-*.tweetdeck.com
-*.twimg.com
-*.twitpic.com
-*.twitter.biz
-*.twitter.com
-*.twitter.jp
-*.twittercommunity.com
-*.twitterflightschool.com
-*.twitterinc.com
-*.twitteroauth.com
-*.twitterstat.us
-*.twtrdns.net
-*.twttr.com
-*.twttr.net
-*.twvid.com
-*.vine.co
-*.x.com
-
-# Instagram: 79 доменов
-
-# Домены (вместе с поддоменами)
-*.achat-followers-instagram.com
-*.acheter-followers-instagram.com
-*.acheterdesfollowersinstagram.com
-*.acheterfollowersinstagram.com
-*.bookstagram.com
-*.carstagram.com
+# Instagram
 *.cdninstagram.com
-*.chickstagram.com
 *.edge-mqtt.facebook.com
 *.fbcdn.net
 *.ig.me
 *.igcdn.com
 *.igsonar.com
 *.igtv.com
-*.imstagram.com
-*.imtagram.com
-*.instaadder.com
-*.instachecker.com
-*.instafallow.com
-*.instafollower.com
-*.instagainer.com
-*.instagda.com
-*.instagify.com
-*.instagmania.com
-*.instagor.com
-*.instagram-brand.com
-*.instagram-engineering.com
-*.instagram-help.com
-*.instagram-press.com
-*.instagram-press.net
 *.instagram.com
-*.instagramci.com
-*.instagramcn.com
-*.instagramdi.com
-*.instagramhashtags.net
-*.instagramhilecim.com
-*.instagramhilesi.org
-*.instagramium.com
-*.instagramizlenme.com
-*.instagramkusu.com
-*.instagramlogin.com
-*.instagramm.com
-*.instagramn.com
-*.instagrampartners.com
-*.instagramphoto.com
-*.instagramq.com
-*.instagramsepeti.com
-*.instagramtakipcisatinal.net
-*.instagramtakiphilesi.com
-*.instagramtips.com
-*.instagramtr.com
-*.instagran.com
-*.instagranm.com
-*.instagrem.com
-*.instagrm.com
-*.instagtram.com
-*.instagy.com
-*.instamgram.com
-*.instangram.com
-*.instanttelegram.com
-*.instaplayer.net
-*.instastyle.tv
-*.instgram.com
-*.intagram.com
-*.intagrm.com
-*.intgram.com
-*.kingstagram.com
-*.lnstagram-help.com
 *.lookaside.fbsbx.com
 *.mqtt-mini.facebook.com
-*.oninstagram.com
-*.online-instagram.com
-*.onlineinstagram.com
-*.theinstagramhack.com
-*.web-instagram.net
-*.wwwinstagram.com
 *.z-p3-chat-e2ee-ig.facebook.com
 *.z-p4-chat-e2ee-ig.facebook.com
 *.z-p42-chat-e2ee-ig.facebook.com
@@ -190,39 +92,9 @@ securetoken.googleapis.com
 api.manus.ai
 *.manus.space
 
-# Notion
-*.notion.com
-*.notion.so
-*.notion.site
-*.notionusercontent.com
-*.notion-static.com
-
-# Meta (Threads, Quest, AI): 26 доменов
-
-# Домены (вместе с поддоменами)
-*.atmeta.com
-*.binoculus.com
-*.buyoculus.com
+# Meta AI
 *.llama.com
 *.meta.ai
-*.meta.com
 *.metaaiusercontent.com
 *.metaaivm.com
 *.muse.ai
-*.ocul.us
-*.oculus-china.com
-*.oculus.com
-*.oculus2014.com
-*.oculus3d.com
-*.oculusblog.com
-*.oculusbrand.com
-*.oculuscasino.net
-*.oculuscdn.com
-*.oculusconnect.com
-*.oculusdiving.com
-*.oculusforbusiness.com
-*.oculusrift.com
-*.oculusvr.com
-*.powersunitedvr.com
-*.threads.com
-*.threads.net
