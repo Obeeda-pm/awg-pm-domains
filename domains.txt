@@ -32,6 +32,12 @@
 *.z-p4-chat-e2ee-ig.facebook.com
 *.z-p42-chat-e2ee-ig.facebook.com
 
+# Pinterest
+*.pinterest.com
+*.pinterest.ru
+*.pinimg.com
+*.pin.it
+
 # ChatGPT
 *.chatgpt.com
 *.openai.com
