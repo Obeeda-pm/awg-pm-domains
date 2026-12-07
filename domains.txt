@@ -104,3 +104,7 @@ api.manus.ai
 *.metaaiusercontent.com
 *.metaaivm.com
 *.muse.ai
+
+# Magnific
+*.magnific.com
+*.freepik.com
